@@ -1,1 +1,2 @@
-Welcome to the Machine-Learning-Library wiki!
+
+[Description of Algorithms](https://github.com/denkovarik/Machine-Learning-Library/wiki/Description-of-Algorithms)
