@@ -1,1 +1,1 @@
-[Perceptron](https://github.com/denkovarik/Machine-Learning-Library/wiki/Description-of-Algorithms/)
+[Perceptron](https://github.com/denkovarik/Machine-Learning-Library/wiki/Description-of-Algorithms/Perceptron)
